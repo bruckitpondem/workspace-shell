@@ -1,0 +1,42 @@
+{
+  "name": "@lifemodel/workspace-shell",
+  "version": "0.1.0",
+  "description": "Composable workspace shell: header, tile grid, collapsible summary, section nav. Framework-agnostic React (bring your own router & styles).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bruckitpondem/workspace-shell.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bruckitpondem/workspace-shell/issues"
+  },
+  "homepage": "https://github.com/bruckitpondem/workspace-shell#readme",
+  "sideEffects": false,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0",
+    "lucide-react": "^0.400.0 || ^0.561.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
